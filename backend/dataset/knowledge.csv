@@ -1,0 +1,254 @@
+topic,intent,content
+LAN,definition,"LAN stands for Local Area Network. It connects computers and devices within a small area like a home, office, school, or campus."
+
+LAN,procedure,"Steps to connect two computers using LAN:
+1. Connect both computers using Ethernet cable or same router.
+2. Open Network Settings.
+3. Enable Ethernet adapter.
+4. Open IPv4 properties.
+5. Assign IP addresses in the same range.
+6. Set subnet mask.
+7. Enable network discovery.
+8. Enable file sharing.
+9. Test using ping command."
+
+LAN,troubleshooting,"If LAN is not working:
+1. Check Ethernet cable connection.
+2. Check LAN port lights.
+3. Restart network adapter.
+4. Check IP address.
+5. Verify both devices are in the same network.
+6. Run ping test."
+
+LAN,troubleshooting,"If computers are connected but cannot communicate:
+1. Check cable.
+2. Check both IP addresses.
+3. Check subnet mask.
+4. Enable network discovery.
+5. Allow file sharing.
+6. Test with ping."
+
+LAN,troubleshooting,"If my PC cannot see other computers on network:
+1. Enable network discovery.
+2. Enable file and printer sharing.
+3. Check firewall settings.
+4. Check workgroup settings.
+5. Restart network services."
+
+IP Configuration,procedure,"To configure a static IP:
+1. Open Control Panel.
+2. Go to Network Settings.
+3. Open adapter properties.
+4. Select IPv4.
+5. Enter IP address.
+6. Enter subnet mask.
+7. Enter gateway.
+8. Enter DNS.
+9. Save settings."
+
+IP Configuration,definition,"An IP address identifies a device on a network. It allows devices to communicate with each other."
+
+IP Configuration,troubleshooting,"If there is no valid IP configuration:
+1. Restart network adapter.
+2. Run ipconfig /release.
+3. Run ipconfig /renew.
+4. Check DHCP.
+5. Verify IP and subnet mask."
+
+IP Configuration,troubleshooting,"If my computer shows 169.254 address:
+1. DHCP failed to assign an IP.
+2. Check cable or Wi-Fi.
+3. Restart adapter.
+4. Renew IP address.
+5. Restart router."
+
+IP Configuration,troubleshooting,"If two computers have different network ranges:
+1. Check subnet mask.
+2. Check DHCP settings.
+3. Verify IP addresses.
+4. Make sure both devices use the same network."
+
+DHCP,definition,"DHCP automatically assigns IP addresses, subnet mask, gateway, and DNS settings to devices."
+
+DHCP,troubleshooting,"If DHCP is not working:
+1. Restart router.
+2. Restart network adapter.
+3. Check DHCP service.
+4. Renew IP address."
+
+DNS,definition,"DNS converts domain names into IP addresses so computers can find websites."
+
+DNS,troubleshooting,"If websites are not opening but internet works:
+1. Check DNS settings.
+2. Try changing DNS server.
+3. Flush DNS cache.
+4. Restart network connection."
+
+DNS,troubleshooting,"If I can ping IP address but websites don't open:
+1. The issue may be DNS.
+2. Check DNS configuration.
+3. Run ipconfig /flushdns."
+
+Router Setup,procedure,"Steps to setup a router:
+1. Connect power.
+2. Connect internet cable to WAN port.
+3. Connect computer.
+4. Open router login page.
+5. Configure Wi-Fi name and password.
+6. Save settings."
+
+Router Setup,troubleshooting,"If router has no internet:
+1. Check power.
+2. Check WAN cable.
+3. Restart router.
+4. Check ISP connection.
+5. Verify router settings."
+
+Network Testing,procedure,"To test network:
+1. Open command prompt.
+2. Run ipconfig.
+3. Use ping command.
+4. Check packet response."
+
+Network Testing,troubleshooting,"If ping fails:
+1. Check cable.
+2. Check IP address.
+3. Check firewall.
+4. Verify devices are on same network."
+
+Routing,definition,"Routing is the process of selecting the path for data packets to travel from source to destination."
+
+Routing,definition,"A router forwards packets between different networks using routing tables."
+
+Routing,procedure,"To check routing table in Windows:
+1. Open Command Prompt.
+2. Type route print.
+3. View available routes."
+
+Routing,troubleshooting,"If devices inside network work but internet does not:
+1. Check default gateway.
+2. Check router connection.
+3. Check routing table.
+4. Check DNS."
+
+Network Adapter,troubleshooting,"If Ethernet adapter is not detected:
+1. Open Device Manager.
+2. Check Network Adapters.
+3. Enable adapter.
+4. Update driver.
+5. Restart computer."
+
+File Sharing,procedure,"To enable file sharing:
+1. Enable network discovery.
+2. Enable file sharing.
+3. Select folder.
+4. Open sharing options.
+5. Give permissions."
+
+File Sharing,troubleshooting,"If shared folder cannot be accessed:
+1. Check network connection.
+2. Check permissions.
+3. Check firewall.
+4. Verify computer name or IP."
+
+IP Configuration,troubleshooting,"If Ethernet shows no valid IP configuration:
+1. Restart network adapter.
+2. Run ipconfig /release.
+3. Run ipconfig /renew.
+4. Check DHCP.
+5. Check IP address and subnet mask."
+
+IP Configuration,procedure,"To check your IP address:
+1. Open Command Prompt.
+2. Type ipconfig.
+3. View IPv4 address, subnet mask, and gateway."
+
+Network Testing,procedure,"To test if network is working:
+1. Open Command Prompt.
+2. Run ping command.
+3. Check replies.
+4. If packets fail, check cable, IP, and firewall."
+
+Network Testing,troubleshooting,"If ping command fails:
+1. Check network cable.
+2. Check IP configuration.
+3. Check firewall.
+4. Confirm both devices are reachable."
+
+Router Setup,troubleshooting,"If router is on but internet is not working:
+1. Check WAN cable.
+2. Restart router.
+3. Check ISP connection.
+4. Check gateway.
+5. Check DNS."
+
+File Sharing,troubleshooting,"If shared folder cannot open:
+1. Check both computers are connected.
+2. Enable sharing.
+3. Check permissions.
+4. Check firewall.
+5. Try using computer IP address."
+
+Routing,procedure,"To check routing table in Windows:
+1. Open Command Prompt.
+2. Type route print.
+3. Check active routes and gateway."
+
+Routing,troubleshooting,"If packets leave PC but do not reach destination:
+1. Check default gateway.
+2. Check routing table.
+3. Test with ping.
+4. Check router path."
+
+Router Setup,troubleshooting,"If router is on but there is no internet connection:
+1. Check WAN cable connection.
+2. Restart the router.
+3. Check ISP connection.
+4. Check router status lights.
+5. Verify gateway settings.
+6. Check DNS settings."
+
+Router Setup,troubleshooting,"If WiFi is connected but internet is not working:
+1. Restart router.
+2. Check WAN connection.
+3. Check ISP service.
+4. Check DNS settings.
+5. Restart network device."
+
+Router Setup,troubleshooting,"Router has power but no internet:
+1. Check internet cable.
+2. Check modem connection.
+3. Restart router.
+4. Check ISP outage.
+5. Verify router configuration."
+
+File Sharing,troubleshooting,"If computers disappear from network list:
+1. Enable network discovery.
+2. Enable file and printer sharing.
+3. Check firewall settings.
+4. Restart network services.
+5. Verify all computers are on the same network."
+
+IP Configuration,troubleshooting,"If Ethernet says no valid IP configuration:
+1. Restart network adapter.
+2. Run ipconfig /release.
+3. Run ipconfig /renew.
+4. Check DHCP service.
+5. Restart router."
+
+DNS,definition,"DNS converts domain names into IP addresses so computers can locate websites."
+
+DNS,troubleshooting,"If internet works but websites don't open:
+1. Check DNS settings.
+2. Flush DNS cache.
+3. Restart network adapter.
+4. Try another DNS server."
+
+Routing,definition,"A router decides where packets go by checking its routing table and selecting the best path to the destination."
+
+Routing,troubleshooting,"If packets leave the PC but do not reach destination:
+1. Check default gateway.
+2. Check routing table.
+3. Test with ping.
+4. Use tracert to find where packets fail."
+
